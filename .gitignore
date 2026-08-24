@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+*.spec.bak
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# PyInstaller
+dist/
+build/
+
+# Test / cache
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# LookLUT runtime artifacts (user projects, secrets)
+*.looklutproj
+projects/
+*.cube
+secrets/
+*.key
+.env
